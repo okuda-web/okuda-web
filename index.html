@@ -1,123 +1,625 @@
+
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>奥田ポートフォリオ</title>
-  </head>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="奈良・大阪の個人店舗・中小企業向けWeb制作。ホームページ制作、LP制作、WordPress構築まで、ビジネスの魅力を伝えるWebサイトを制作します。">
+
+  <title>Okuda Web Studio | 奈良・大阪のWeb制作</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
 <body>
-  
-<header>
+
+<!-- HEADER -->
+<header class="header">
   <div class="header-inner">
-    <h1 class="logo">Okuda Web Studio</h1>
-    <div class="hamburger">☰</div>
+    <a href="#" class="logo">OKUDA<span>®</span></a>
+
+    <nav class="nav">
+      <a href="#about">私たちについて</a>
+      <a href="#works">制作実績</a>
+      <a href="#service">サービス</a>
+      <a href="#price">料金</a>
+      <a href="#contact" class="nav-contact">お問い合わせ ↗</a>
+    </nav>
   </div>
 </header>
 
-<!-- ヒーロー -->
+
+<main>
+
+<!-- HERO -->
 <section class="hero">
+
   <div class="hero-inner">
-    <h2>
-      初めてでも安心。<br>
-      気軽に相談できるWeb制作
-    </h2>
 
-    <p>
-      個人事業主・店舗向けにホームページ制作を行っています。<br>
-      小さなご相談からでもお気軽にご連絡ください。
+    <div class="hero-label">
+      <span class="label-line"></span>
+      NARA / OSAKA WEB CREATIVE STUDIO
+    </div>
+
+    <h1>
+      あなたの魅力を、<br>
+      <span>伝わるWebサイトに。</span>
+    </h1>
+
+    <p class="hero-description">
+      個人店舗・中小企業のためのホームページ制作。<br>
+      デザインだけでなく、伝えたい想いやサービスの魅力まで<br class="pc-only">
+      届けるWebサイトを、一つひとつ丁寧に制作します。
     </p>
 
-    <a href="https://www.instagram.com/okuda_web_studio/" 
-   class="cta-btn" 
-   target="_blank" 
-   rel="noopener noreferrer">
-  まずは相談してみる
-</a>
+    <div class="hero-actions">
+      <a href="#contact" class="primary-button">
+        制作について相談する <span>↗</span>
+      </a>
+
+      <a href="#works" class="secondary-link">
+        制作実績を見る <span>↓</span>
+      </a>
+    </div>
+
+    <div class="hero-bottom">
+      <span>WEB DESIGN / WORDPRESS / LANDING PAGE</span>
+      <span>SCROLL TO DISCOVER ↓</span>
+    </div>
+
   </div>
+
+  <div class="hero-decoration">O</div>
+
 </section>
 
-<!-- サービス内容 -->
-<section class="services">
-  <div class="services-inner">
-    <h2>サービス内容</h2>
 
-    <div class="service-cards">
-      <div class="card">
+<!-- PROBLEM -->
+<section class="problem section-padding">
+
+  <div class="section-heading">
+    <span>01 / お悩み</span>
+    <span>YOUR CHALLENGES</span>
+  </div>
+
+  <div class="problem-content">
+
+    <div class="problem-title">
+      <h2>
+        こんなお悩み、<br>
+        <span>ありませんか？</span>
+      </h2>
+
+      <p>
+        Webサイトについて、こんな不安やお悩みを<br>
+        お持ちではないでしょうか。
+      </p>
+    </div>
+
+    <div class="problem-list">
+
+      <div class="problem-item">
+        <span>01</span>
+        <p>ホームページを作りたいけど、何から始めればいいかわからない。</p>
+      </div>
+
+      <div class="problem-item">
+        <span>02</span>
+        <p>制作会社に依頼すると費用が高くなりそう。</p>
+      </div>
+
+      <div class="problem-item">
+        <span>03</span>
+        <p>お店やサービスの魅力をうまく伝えられていない。</p>
+      </div>
+
+      <div class="problem-item">
+        <span>04</span>
+        <p>スマートフォンでも見やすいサイトにしたい。</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <p class="problem-message">
+    そんなお悩みに、身近なWeb制作パートナーとしてお応えします。
+  </p>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about section-padding" id="about">
+
+  <div class="section-heading">
+    <span>02 / 私たちについて</span>
+    <span>ABOUT US</span>
+  </div>
+
+  <div class="about-content">
+
+    <div class="about-main">
+      <p class="eyebrow">ABOUT OKUDA WEB STUDIO</p>
+
+      <h2>
+        見た目だけではない、<br>
+        <span>伝わることを大切に。</span>
+      </h2>
+    </div>
+
+    <div class="about-text">
+
+      <p>
+        Okuda Web Studioは、奈良・大阪を中心に
+        個人店舗や中小企業向けのWebサイトを制作しています。
+      </p>
+
+      <p>
+        私たちが大切にしているのは、ただ見た目を整えることではありません。
+        お店や企業が持つ魅力、サービスへの想いを理解し、
+        それを訪問した人にわかりやすく伝えることです。
+      </p>
+
+      <p>
+        初めてホームページを作る方にも安心していただけるよう、
+        ご相談から公開まで丁寧に対応します。
+      </p>
+
+      <a href="#contact" class="text-link">
+        まずはお気軽にご相談ください ↗
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="about-points">
+
+    <div>
+      <span>01</span>
+      <h3>目的に合わせた設計</h3>
+      <p>お客様の目的やターゲットに合わせて構成を考えます。</p>
+    </div>
+
+    <div>
+      <span>02</span>
+      <h3>見やすく使いやすいデザイン</h3>
+      <p>スマートフォンでも快適に見られるサイトを制作します。</p>
+    </div>
+
+    <div>
+      <span>03</span>
+      <h3>相談しやすい制作体制</h3>
+      <p>専門用語をできるだけ使わず、わかりやすくご案内します。</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- WORKS -->
+<section class="works section-padding" id="works">
+
+  <div class="section-heading">
+    <span>03 / 制作実績</span>
+    <span>OUR PROJECTS</span>
+  </div>
+
+  <div class="section-title">
+    <div>
+      <h2>これまでの<span>制作実績。</span></h2>
+      <p>業種や目的に合わせたWebサイトをご紹介します。</p>
+    </div>
+
+    <a href="https://okuda-web.github.io/portfolio/" class="text-link" target="_blank" rel="noopener noreferrer">
+      実績をもっと見る ↗
+    </a>
+  </div>
+
+
+  <div class="works-grid">
+
+    <article class="work-card">
+      <a href="https://okuda-web.github.io/okuda-web/" target="_blank" rel="noopener noreferrer" class="work-image image-studio">
+        <div class="mockup mockup-studio">
+          <small>OKUDA</small>
+          <strong>WEB<br>STUDIO.</strong>
+          <span>DESIGN YOUR FUTURE.</span>
+        </div>
+        <span class="work-arrow">↗</span>
+      </a>
+
+      <div class="work-info">
+        <div>
+          <span>WEB DESIGN / BRANDING</span>
+          <h3>Okuda Web Studio</h3>
+          <p>Web制作サービス紹介サイト</p>
+        </div>
+        <span class="work-number">01</span>
+      </div>
+    </article>
+
+
+    <article class="work-card">
+      <a href="https://okuda-web.github.io/sunrise-cafe/" target="_blank" rel="noopener noreferrer" class="work-image image-cafe">
+        <div class="mockup mockup-cafe">
+          <small>WELCOME TO</small>
+          <strong>Sunrise<br>Cafe.</strong>
+          <span>GOOD COFFEE, GOOD DAYS.</span>
+        </div>
+        <span class="work-arrow">↗</span>
+      </a>
+
+      <div class="work-info">
+        <div>
+          <span>WEB DESIGN / CAFE</span>
+          <h3>Sunrise Cafe</h3>
+          <p>カフェのホームページ</p>
+        </div>
+        <span class="work-number">02</span>
+      </div>
+    </article>
+
+
+    <article class="work-card">
+      <a href="https://okudaweb2026.shop/" target="_blank" rel="noopener noreferrer" class="work-image image-hair">
+        <div class="mockup mockup-hair">
+          <small>HAIR SALON</small>
+          <strong>Luxe<br>Hair.</strong>
+          <span>BEAUTY IN EVERY DETAIL.</span>
+        </div>
+        <span class="work-arrow">↗</span>
+      </a>
+
+      <div class="work-info">
+        <div>
+          <span>WORDPRESS / BEAUTY</span>
+          <h3>Luxe Hair</h3>
+          <p>美容室のブランディングサイト</p>
+        </div>
+        <span class="work-number">03</span>
+      </div>
+    </article>
+
+
+    <article class="work-card">
+      <a href="https://okuda-web.github.io/ignite-gym/" target="_blank" rel="noopener noreferrer" class="work-image image-gym">
+        <div class="mockup mockup-gym">
+          <small>TRAIN HARDER.</small>
+          <strong>IGNITE<br>YOUR<br>LIMITS.</strong>
+          <span>IGNITE GYM</span>
+        </div>
+        <span class="work-arrow">↗</span>
+      </a>
+
+      <div class="work-info">
+        <div>
+          <span>LANDING PAGE / FITNESS</span>
+          <h3>Ignite Gym</h3>
+          <p>ジムのランディングページ</p>
+        </div>
+        <span class="work-number">04</span>
+      </div>
+    </article>
+
+
+    <article class="work-card">
+      <a href="https://mirai.okudaweb2026.shop/" target="_blank" rel="noopener noreferrer" class="work-image image-tax">
+        <div class="mockup mockup-tax">
+          <small>TAX ACCOUNTANT OFFICE</small>
+          <strong>みらい<br>税理士事務所</strong>
+          <span>未来を、ともに考える。</span>
+        </div>
+        <span class="work-arrow">↗</span>
+      </a>
+
+      <div class="work-info">
+        <div>
+          <span>WORDPRESS / CORPORATE</span>
+          <h3>みらい税理士事務所</h3>
+          <p>税理士事務所のホームページ</p>
+        </div>
+        <span class="work-number">05</span>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="works-note">
+    ※掲載作品はポートフォリオ用の制作物を含みます。
+  </p>
+
+</section>
+
+
+<!-- SERVICE -->
+<section class="service section-padding" id="service">
+
+  <div class="section-heading">
+    <span>04 / サービス</span>
+    <span>WHAT WE DO</span>
+  </div>
+
+  <div class="section-title">
+    <div>
+      <h2>必要なものを、<span>必要なカタチで。</span></h2>
+      <p>目的やご予算に合わせて、最適なWeb制作をご提案します。</p>
+    </div>
+  </div>
+
+
+  <div class="service-list">
+
+    <div class="service-item">
+      <span class="service-number">01</span>
+      <div class="service-name">
         <h3>ホームページ制作</h3>
-        <p>個人事業主・店舗向けにわかりやすいサイトを制作します。</p>
+        <span>WEBSITE</span>
       </div>
+      <p>
+        お店や企業の魅力、サービス内容をわかりやすく伝える
+        ホームページを制作します。
+      </p>
+      <span class="service-arrow">↗</span>
+    </div>
 
-      <div class="card">
-        <h3>LP制作</h3>
-        <p>商品やサービスの魅力を1ページで伝えるLPを制作します。</p>
+    <div class="service-item">
+      <span class="service-number">02</span>
+      <div class="service-name">
+        <h3>ランディングページ制作</h3>
+        <span>LANDING PAGE</span>
       </div>
+      <p>
+        商品やサービスの特徴を整理し、
+        問い合わせや申し込みにつながるページを制作します。
+      </p>
+      <span class="service-arrow">↗</span>
+    </div>
 
-      <div class="card">
-        <h3>修正・更新サポート</h3>
-        <p>テキスト変更や画像差し替えなど柔軟に対応します。</p>
+    <div class="service-item">
+      <span class="service-number">03</span>
+      <div class="service-name">
+        <h3>WordPress構築</h3>
+        <span>WORDPRESS</span>
       </div>
+      <p>
+        お知らせやブログなどを、ご自身で更新できる
+        Webサイトを構築します。
+      </p>
+      <span class="service-arrow">↗</span>
+    </div>
+
+    <div class="service-item">
+      <span class="service-number">04</span>
+      <div class="service-name">
+        <h3>サイト修正・更新</h3>
+        <span>MAINTENANCE</span>
+      </div>
+      <p>
+        テキストや画像の変更、レイアウト調整など、
+        既存サイトの修正にも対応します。
+      </p>
+      <span class="service-arrow">↗</span>
     </div>
 
   </div>
+
 </section>
 
-<!-- 強み -->
-<section class="strength">
-  <div class="strength-inner">
-    <h2>選ばれる理由</h2>
 
-    <div class="strength-cards">
+<!-- PRICE -->
+<section class="price section-padding" id="price">
 
-      <div class="strength-card">
-        <h3>丁寧なヒアリング</h3>
-        <p>
-          お客様の目的やご要望をしっかりお伺いし、
-          最適なWebサイトをご提案します。
-        </p>
-      </div>
+  <div class="section-heading">
+    <span>05 / 料金</span>
+    <span>PRICE GUIDE</span>
+  </div>
 
-      <div class="strength-card">
-        <h3>スピード対応</h3>
-        <p>
-          ご相談から制作まで迅速に対応。
-          小さな修正も柔軟に対応いたします。
-        </p>
-      </div>
+  <div class="price-content">
 
-      <div class="strength-card">
-        <h3>わかりやすい説明</h3>
-        <p>
-          Webが苦手な方でも安心。
-          専門用語を使わず丁寧にご説明します。
-        </p>
-      </div>
+    <div class="price-intro">
+      <h2>
+        わかりやすい料金で、<br>
+        <span>始めやすいWeb制作を。</span>
+      </h2>
+
+      <p>
+        ご希望の内容やページ数に合わせて、
+        制作前にお見積もりをご案内します。
+      </p>
+    </div>
+
+    <div class="price-card">
+
+      <span class="price-label">MONITOR PLAN</span>
+      <h3>ホームページ制作</h3>
+
+      <p class="price-amount">
+        <span>¥</span>30,000〜50,000
+      </p>
+
+      <p class="price-tax">税込・モニター価格の目安</p>
+
+      <div class="price-line"></div>
+
+      <ul>
+        <li>スマートフォン対応</li>
+        <li>基本的なページ構成・デザイン</li>
+        <li>お問い合わせ導線の設計</li>
+        <li>公開までのサポート</li>
+      </ul>
+
+      <p class="price-note">
+        ※制作内容・ページ数・機能によって料金は変動します。<br>
+        ※ドメイン・サーバー・有料素材等は別途費用がかかる場合があります。<br>
+        ※モニター価格の適用条件・募集状況はお問い合わせください。
+      </p>
+
+      <a href="#contact" class="price-button">
+        料金について相談する ↗
+      </a>
 
     </div>
+
   </div>
+
 </section>
 
-<section class="cta">
-  <div class="cta-inner">
-    <h2>まずはお気軽にご相談ください</h2>
-    <p>
-      ホームページ制作・修正など
-      小さなことでもお気軽にお問い合わせください。
-    </p>
 
-    <a href="https://www.instagram.com/okuda_web_studio/" 
-   class="cta-button" 
-   target="_blank" 
-   rel="noopener noreferrer">
-  まずは相談してみる
-</a>
+<!-- FLOW -->
+<section class="flow section-padding">
+
+  <div class="section-heading">
+    <span>06 / 制作の流れ</span>
+    <span>HOW WE WORK</span>
   </div>
+
+  <div class="section-title">
+    <div>
+      <h2>ご相談から公開まで、<span>丁寧に。</span></h2>
+      <p>初めての方にもわかりやすく、順番に進めていきます。</p>
+    </div>
+  </div>
+
+  <div class="flow-grid">
+
+    <div class="flow-item">
+      <span>STEP 01</span>
+      <h3>お問い合わせ</h3>
+      <p>Instagramからお気軽にご連絡ください。</p>
+    </div>
+
+    <div class="flow-item">
+      <span>STEP 02</span>
+      <h3>ヒアリング・お見積もり</h3>
+      <p>目的やご希望を伺い、制作内容と料金をご案内します。</p>
+    </div>
+
+    <div class="flow-item">
+      <span>STEP 03</span>
+      <h3>デザイン・制作</h3>
+      <p>内容をご確認いただきながら制作を進めます。</p>
+    </div>
+
+    <div class="flow-item">
+      <span>STEP 04</span>
+      <h3>確認・公開</h3>
+      <p>最終確認後、Webサイトを公開・納品します。</p>
+    </div>
+
+  </div>
+
 </section>
 
+
+<!-- FAQ -->
+<section class="faq section-padding">
+
+  <div class="section-heading">
+    <span>07 / よくあるご質問</span>
+    <span>FAQ</span>
+  </div>
+
+  <div class="faq-content">
+
+    <h2>よくあるご質問</h2>
+
+    <div class="faq-list">
+
+      <details class="faq-item">
+        <summary>ホームページ制作を初めて依頼するのですが、大丈夫ですか？</summary>
+        <p>
+          もちろん大丈夫です。ご希望や目的をお伺いしながら、
+          制作内容をわかりやすくご案内します。
+          まずはお気軽にご相談ください。
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>制作料金はどのくらいかかりますか？</summary>
+        <p>
+          制作内容やページ数によって異なります。
+          ご希望をお伺いしたうえで、制作前にお見積もりをご案内します。
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>スマートフォンにも対応していますか？</summary>
+        <p>
+          はい。スマートフォン・タブレット・パソコンなど、
+          画面サイズに合わせて見やすく表示されるよう制作します。
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>奈良・大阪以外からでも依頼できますか？</summary>
+        <p>
+          はい。オンラインでのご相談が可能なため、
+          対応地域についてはお気軽にお問い合わせください。
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>相談や見積もりだけでも大丈夫ですか？</summary>
+        <p>
+          もちろんです。ご相談・お見積もりの段階で
+          制作を決めていただく必要はありません。
+        </p>
+      </details>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact section-padding" id="contact">
+
+  <span class="contact-number">08 / お問い合わせ</span>
+
+  <p class="contact-label">LET'S START SOMETHING GOOD.</p>
+
+  <h2>
+    まずは、<br>
+    <span>お話を聞かせてください。</span>
+  </h2>
+
+  <p class="contact-description">
+    ホームページ制作についてのご相談・お見積もりなど、<br>
+    どんな小さなことでもお気軽にご連絡ください。
+  </p>
+
+  <a href="https://www.instagram.com/okuda_web_studio/"
+     class="contact-button"
+     target="_blank"
+     rel="noopener noreferrer">
+    Instagramから相談する <span>↗</span>
+  </a>
+
+  <p class="contact-location">NARA / OSAKA, JAPAN</p>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
 <footer class="footer">
-  <div class="footer-inner">
-    <p>© 2026 Okuda Web Studio. All Rights Reserved.</p>
-  </div>
+
+  <a href="#" class="footer-logo">OKUDA<span>®</span></a>
+
+  <p>© 2026 OKUDA WEB STUDIO. ALL RIGHTS RESERVED.</p>
+
+  <a href="#" class="back-top">ページトップ ↑</a>
+
 </footer>
 
 </body>
